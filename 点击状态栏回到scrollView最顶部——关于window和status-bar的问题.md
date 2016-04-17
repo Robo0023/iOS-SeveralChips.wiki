@@ -33,4 +33,4 @@ window_需要一个根控制器。因为系统不允许在设置rootViewControll
 **还可以将这个根控制器设置为单粒，重写setter方法，这样如果想什么时候改一下status bar，就给这个单粒控制器传值就好。**
 - 解决方法2-2：  
 设置Info.plist中的`View controller-based status bar appearance`值为NO，即将status bar交给Application控制。（不设置默认为YES，即status bar受ViewController控制）  
-#### 我的BS005项目中暂用方案1-1和2-2.
+#### 我的BS005项目中暂用方案1-1和2-2（现在最好别用2-2了）.
