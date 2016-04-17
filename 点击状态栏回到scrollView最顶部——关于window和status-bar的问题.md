@@ -27,7 +27,7 @@ window_需要一个根控制器。因为系统不允许在设置rootViewControll
 - 原因：  
 已证实这与window的位置无关。status bar受ViewController控制。
 - 解决方法2-1：   
-_status bar不可见_是受到了window根控制器的影响，别给window根控制器就好。
+_status bar不可见_是受到了window根控制器的影响。别给window根控制器就好。自定义window根控制器后，在这个跟控制器里实现hidden和style相关方法。
 - 解决方法2-2：  
 设置Info.plist中的`View controller-based status bar appearance`值为NO，即将status bar交给Application控制。（不设置默认为YES，即status bar受ViewController控制）  
 #### 我的BS005项目中暂用方案1-1和2-2.
