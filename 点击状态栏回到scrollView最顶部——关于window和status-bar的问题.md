@@ -34,4 +34,5 @@ window_需要一个根控制器。因为系统不允许在设置rootViewControll
 - 解决方法2-2：  
 设置Info.plist中的`View controller-based status bar appearance`值为NO，即将status bar交给Application控制。（不设置默认为YES，即status bar受ViewController控制）  
 我的BS005项目中暂用方案1-1和2-2.  
-### 现在最好别用1-1和2-2了，直接给window一个根控制器，还能控制状态栏。
+现在最好别用1-1和2-2了，直接给window一个根控制器，还能控制状态栏。
+***
