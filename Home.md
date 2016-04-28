@@ -7,4 +7,4 @@ __Have a try.__
 
 - [Cell自动计算高度时的警告](https://github.com/Robo0023/iOS-SeveralChips/wiki/Cell%E8%87%AA%E5%8A%A8%E8%AE%A1%E7%AE%97%E9%AB%98%E5%BA%A6%E6%97%B6%E7%9A%84%E8%AD%A6%E5%91%8A)
 
-－ [block传值](https://github.com/Robo0023/iOS-SeveralChips.wiki.git)
+- [block传值](https://github.com/Robo0023/iOS-SeveralChips/wiki/block%E4%BC%A0%E5%80%BC)
